@@ -26,7 +26,7 @@ Considerando inicialmente que exista a branch **devel** criada e atualizada com 
 
 `git checkout -b feature-signup` e `git checkout -b feature-signin` - para criar e acessar as branches **_feature-signin_** e **_feature-signup_**.
 
-Após o desenvolvimento das funcionalidades, adds e commits, os usuários devem fazer o merge na branch **devel**. 
+2. Após o desenvolvimento das funcionalidades, adds e commits, os usuários devem fazer o merge na branch **devel**. 
 
 O próximo passo é de extrema importância e, por isso, necessita de atenção.
 Deve-se haver a organização entre os usuários 1 e 2 para que entre em um acordo sobre quem realizará o merge primeiro. Supondo-se que o usuário 1 realizará o merge primeiramente. Para isso deve-se ir para a branch **devel**.
