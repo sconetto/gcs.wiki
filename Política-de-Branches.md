@@ -8,7 +8,7 @@ Branches
 
 **Devel** - Branch para integração de novas funcionalidades.
 
-Essas são as duas branches principais. A branch **Master** é aquela que dever permanecer estável. A Devel é aquela onde será feita a integração com as novas funcionalidades desenvolvidas.
+Essas são as duas branches principais. A branch **Master** é aquela que deve permanecer estável. A Devel é aquela onde será feita a integração com as novas funcionalidades desenvolvidas.
 
 
 
